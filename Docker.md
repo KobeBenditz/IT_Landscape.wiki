@@ -28,7 +28,7 @@ Ook heb ik gecontroleerd of Docker Compose aanwezig was:
 docker compose version
 ```
 
-<img width="1070" height="991" alt="docker 01" src="https://github.com/user-attachments/assets/762c104a-825e-4a65-908f-5d4f8f3dd74c" />
+<img width="1070" height="auto" alt="docker 01" src="https://github.com/user-attachments/assets/762c104a-825e-4a65-908f-5d4f8f3dd74c" />
 
 ---
 
@@ -44,7 +44,7 @@ Docker downloadde automatisch de nodige image en startte daarna de container.
 
 De melding `Hello from Docker!` betekende dat Docker correct werkte.
 
-<img width="1036" height="687" alt="docker 02" src="https://github.com/user-attachments/assets/7007461f-5094-4e61-8376-9a833fc4e307" />
+<img width="1036" height="auto" alt="docker 02" src="https://github.com/user-attachments/assets/7007461f-5094-4e61-8376-9a833fc4e307" />
 
 
 Met volgend commando kon ik alle containers bekijken:
@@ -53,7 +53,7 @@ Met volgend commando kon ik alle containers bekijken:
 docker ps -a
 ```
 
-<img width="1059" height="390" alt="docker 03" src="https://github.com/user-attachments/assets/dda5f79e-5ee6-4da6-aba3-a28dda79a14a" />
+<img width="1059" height="auto" alt="docker 03" src="https://github.com/user-attachments/assets/dda5f79e-5ee6-4da6-aba3-a28dda79a14a" />
 
 
 ---
@@ -72,7 +72,7 @@ Daarna kon ik de actieve container bekijken met:
 docker ps
 ```
 
-<img width="1809" height="570" alt="docker 04" src="https://github.com/user-attachments/assets/8cd8d46f-4a24-4106-ac6a-ff0aee8343d7" />
+<img width="1809" height="auto" alt="docker 04" src="https://github.com/user-attachments/assets/8cd8d46f-4a24-4106-ac6a-ff0aee8343d7" />
 
 Ik kon de website openen via:
 
@@ -82,7 +82,7 @@ http://localhost:8080
 
 Daar zag ik de standaard Nginx pagina.
 
-<img width="1447" height="615" alt="docker 05" src="https://github.com/user-attachments/assets/c99d828d-6eb7-4f10-b2e6-8650d876d406" />
+<img width="1447" height="auto" alt="docker 05" src="https://github.com/user-attachments/assets/c99d828d-6eb7-4f10-b2e6-8650d876d406" />
 
 ### Enkele Docker commando's
 
@@ -116,8 +116,8 @@ Een commando uitvoeren in de container:
 docker exec mijn-nginx nginx -v
 ```
 
-<img width="1886" height="729" alt="docker 06,1" src="https://github.com/user-attachments/assets/c94e2684-97ac-448f-b698-4f30ed6c7293" />
-<img width="1860" height="998" alt="docker 06,2" src="https://github.com/user-attachments/assets/985e48aa-9fd6-4c5e-ab02-e0a1c2658130" />
+<img width="1886" height="auto" alt="docker 06,1" src="https://github.com/user-attachments/assets/c94e2684-97ac-448f-b698-4f30ed6c7293" />
+<img width="1860" height="auto" alt="docker 06,2" src="https://github.com/user-attachments/assets/985e48aa-9fd6-4c5e-ab02-e0a1c2658130" />
 
 ---
 
@@ -131,7 +131,7 @@ docker image ls
 
 Hier stonden onder andere `nginx`, `hello-world` en later ook mijn eigen image.
 
-<img width="1108" height="244" alt="docker 07" src="https://github.com/user-attachments/assets/fe26ee37-11d8-4797-b7c9-f330715e9578" />
+<img width="1108" height="auto" alt="docker 07" src="https://github.com/user-attachments/assets/fe26ee37-11d8-4797-b7c9-f330715e9578" />
 
 ---
 
@@ -169,7 +169,7 @@ Daarna heb ik mijn eigen image gebouwd:
 docker build -t mijn-website:v1 .
 ```
 
-<img width="1905" height="964" alt="docker 08" src="https://github.com/user-attachments/assets/9342b381-a00f-498e-bb03-a8e98106942e" />
+<img width="1905" height="auto" alt="docker 08" src="https://github.com/user-attachments/assets/9342b381-a00f-498e-bb03-a8e98106942e" />
 
 
 Ik startte de image daarna met:
@@ -184,7 +184,7 @@ Mijn eigen website kon ik openen via:
 http://localhost:8081
 ```
 
-<img width="1189" height="564" alt="docker 09" src="https://github.com/user-attachments/assets/9699280f-a4c5-4fb8-9bc6-590915c98b34" />
+<img width="1189" height="auto" alt="docker 09" src="https://github.com/user-attachments/assets/9699280f-a4c5-4fb8-9bc6-590915c98b34" />
 
 
 ---
@@ -224,7 +224,7 @@ Daarna controleerde ik de container met:
 docker compose ps
 ```
 
-<img width="1700" height="236" alt="docker 11" src="https://github.com/user-attachments/assets/04f9462a-8b78-4f68-9d9c-c705761af383" />
+<img width="1700" height="auto" alt="docker 11" src="https://github.com/user-attachments/assets/04f9462a-8b78-4f68-9d9c-c705761af383" />
 
 
 De website was bereikbaar via:
@@ -233,7 +233,7 @@ De website was bereikbaar via:
 http://localhost:8082
 ```
 
-<img width="903" height="398" alt="docker 12" src="https://github.com/user-attachments/assets/85f6d671-4a85-4efb-9ae8-1ac1f1ede244" />
+<img width="903" height="auto" alt="docker 12" src="https://github.com/user-attachments/assets/85f6d671-4a85-4efb-9ae8-1ac1f1ede244" />
 
 
 Enkele andere Compose commando's die ik getest heb:
@@ -244,7 +244,7 @@ docker compose start
 docker compose logs
 docker compose down
 ```
-<img width="1751" height="331" alt="docker 13" src="https://github.com/user-attachments/assets/ea41a420-f44e-428b-951a-70755f515c36" />
+<img width="1751" height="auto" alt="docker 13" src="https://github.com/user-attachments/assets/ea41a420-f44e-428b-951a-70755f515c36" />
 ---
 
 
