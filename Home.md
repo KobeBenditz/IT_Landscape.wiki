@@ -2,7 +2,7 @@
 
 ## Opdrachten
 
-- Docker
-- CMS
-- MongoDB
-- CI-CD
+- [Docker](Docker)
+- [CMS](CMS)
+- [MongoDB](MongoDB)
+- [CI-CD](CI-CD)
