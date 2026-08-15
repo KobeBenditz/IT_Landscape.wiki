@@ -73,7 +73,7 @@ docker compose ps
 ```
 
 
-<img width="1901" height="400" alt="CMS 01" src="https://github.com/user-attachments/assets/54829278-2aa1-4d3d-81d1-844e949d870e" />
+<img width="1901" height="auto" alt="CMS 01" src="https://github.com/user-attachments/assets/54829278-2aa1-4d3d-81d1-844e949d870e" />
 
 
 Op deze screenshot zijn zowel de WordPress container als de database container actief.
@@ -92,7 +92,7 @@ Daar heb ik de installatie van WordPress uitgevoerd.
 
 Na de installatie kon ik inloggen op het WordPress dashboard.
 
-<img width="1847" height="948" alt="CMS 03" src="https://github.com/user-attachments/assets/d443f9ee-431d-44d2-afab-94a192e350d8" />
+<img width="1847" height="auto" alt="CMS 03" src="https://github.com/user-attachments/assets/d443f9ee-431d-44d2-afab-94a192e350d8" />
 
 
 Vanuit het dashboard kon ik pagina's, afbeeldingen en het uiterlijk van mijn website beheren.
@@ -137,7 +137,7 @@ Op deze screenshot is de pagina **Over mij** te zien.
 
 Ook mijn werkervaring werd als een aparte pagina opgebouwd.
 
-<img width="1849" height="955" alt="4,10" src="https://github.com/user-attachments/assets/473e66a8-664a-4b45-89a5-55426942e515" />
+<img width="1849" height="auto" alt="4,10" src="https://github.com/user-attachments/assets/473e66a8-664a-4b45-89a5-55426942e515" />
 
 
 ---
@@ -146,7 +146,7 @@ Ook mijn werkervaring werd als een aparte pagina opgebouwd.
 
 Ik heb mijn profielfoto toegevoegd via de mediabibliotheek van WordPress.
 
-<img width="1858" height="868" alt="4,5" src="https://github.com/user-attachments/assets/d68d117b-7e1e-4cc7-9abc-a67b9a0f20d8" />
+<img width="1858" height="auto" alt="4,5" src="https://github.com/user-attachments/assets/d68d117b-7e1e-4cc7-9abc-a67b9a0f20d8" />
 
 
 Hierdoor kon ik de afbeelding op mijn website gebruiken zonder ze rechtstreeks in de bestanden van de website te moeten plaatsen.
@@ -159,12 +159,12 @@ Om mijn website er beter uit te laten zien heb ik het **Astra thema** geïnstall
 
 Een WordPress-thema bepaalt voor een groot deel hoe een website eruitziet.
 
-<img width="1855" height="937" alt="4,4" src="https://github.com/user-attachments/assets/49f500e3-2290-49b8-85ba-2661a53c7452" />
+<img width="1855" height="auto" alt="4,4" src="https://github.com/user-attachments/assets/49f500e3-2290-49b8-85ba-2661a53c7452" />
 
 
 Daarna heb ik het uiterlijk van de website verder aangepast.
 
-<img width="1828" height="951" alt="4,1" src="https://github.com/user-attachments/assets/ce310038-bb96-4c1f-9f65-dd5973c6f551" />
+<img width="1828" height="auto" alt="4,1" src="https://github.com/user-attachments/assets/ce310038-bb96-4c1f-9f65-dd5973c6f551" />
 
 
 Ik heb geprobeerd de website simpel te houden en de stijl van mijn oorspronkelijke CV een beetje te volgen.
@@ -175,7 +175,7 @@ Ik heb geprobeerd de website simpel te houden en de stijl van mijn oorspronkelij
 
 Na het aanpassen van de pagina's en het thema was mijn CV als website beschikbaar via WordPress.
 
-<img width="1854" height="955" alt="4,6" src="https://github.com/user-attachments/assets/5e0cadaa-b581-4da7-a35d-009cad857ee8" />
+<img width="1854" height="auto" alt="4,6" src="https://github.com/user-attachments/assets/5e0cadaa-b581-4da7-a35d-009cad857ee8" />
 
 
 Dit is de uiteindelijke homepage van mijn CV website.
