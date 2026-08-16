@@ -97,7 +97,15 @@ Na de installatie kon ik inloggen op het WordPress dashboard.
 
 Vanuit het dashboard kon ik pagina's, afbeeldingen en het uiterlijk van mijn website beheren.
 
-Als er problemen zijn bij het installeren of gebruiken van WordPress kan de officiële documentatie van WordPress of Docker gebruikt worden.
+---
+
+## Hulpbronnen
+
+Als er problemen zijn bij het opstarten of gebruiken van WordPress kunnen deze bronnen gebruikt worden:
+
+- [WordPress documentatie](https://wordpress.org/documentation/)
+- [Officiële WordPress Docker image](https://hub.docker.com/_/wordpress)
+- [Docker WordPress voorbeeld](https://docs.docker.com/reference/samples/wordpress/)
 
 ---
 
