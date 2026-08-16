@@ -6,3 +6,4 @@
 - [CMS](CMS)
 - [MongoDB](MongoDB)
 - [CI-CD](CI-CD)
+- [Odoo](Odoo)
