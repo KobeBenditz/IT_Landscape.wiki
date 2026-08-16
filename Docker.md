@@ -10,6 +10,8 @@ Docker wordt veel gebruikt bij webapplicaties, databases, testen en CI/CD.
 
 Docker bestaat sinds 2013 en heeft containers veel makkelijker gemaakt om te gebruiken.
 
+Als voorbereiding heb ik de Docker 101 tutorial gevolgd. Hier heb ik de basis geleerd over images, containers, poorten en het uitvoeren van Docker commando’s.
+
 ---
 
 ## Docker installeren
